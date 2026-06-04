@@ -1,0 +1,10 @@
+python-dotenv
+python-telegram-bot
+requests
+yfinance
+schedule
+py_clob_client_v2
+gspread
+oauth2client
+polymarket_apis
+playwright

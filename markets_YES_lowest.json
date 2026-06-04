@@ -1,0 +1,35 @@
+{
+    "_comment": "All times are in Lisbon, Portugal local timezone",
+    "bankroll_usd": 1000.0,
+    "kelly_fraction_multiplier": 1.0,
+    "max_exposure_per_bet_usd": 5.0,
+    "limit_order_margin": 0.00,
+    "locations": [
+        {
+            "name": "Paris",
+            "execution_time": "02:08",
+            "slug_base": "lowest-temperature-in-paris-on",
+            "keywords": [
+                "Paris",
+                "temperature"
+            ],
+            "wunderground_url": "https://www.wunderground.com/history/daily/fr/bonneuil-en-france/LFPB",
+            "unit": "C",
+            "day_offset": 0,
+            "enabled": false
+        },
+        {
+            "name": "London",
+            "execution_time": "01:08",
+            "slug_base": "lowest-temperature-in-london-on",
+            "keywords": [
+                "London",
+                "temperature"
+            ],
+            "wunderground_url": "https://www.wunderground.com/history/daily/gb/london/EGLC",
+            "unit": "C",
+            "day_offset": 0,
+            "enabled": true
+        }
+    ]
+}
