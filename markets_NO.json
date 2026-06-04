@@ -1,0 +1,26 @@
+{
+    "_comment": "All times are in Lisbon, Portugal local timezone",
+    "bankroll_usd": 1000.0,
+    "kelly_fraction_multiplier": 1.0,
+    "max_exposure_per_bet_usd": 5.0,
+    "limit_order_margin": 0.00,
+    "realfeel_threshold": 5.0,
+    "locations": [
+        {
+            "name": "Paris",
+            "execution_time": "02:08",
+            "slug_base": "lowest-temperature-in-paris-on",
+            "keywords": [
+                "Paris",
+                "temperature"
+            ],
+            "accuweather_location_name": "Charles de Gaulle Airport Station",
+            "accuweather_poi_key": "2460_poi",
+            "std_dev": 1.0,
+            "unit": "C",
+            "day_offset": 1,
+            "enabled": true,
+            "exclusion_distance_from_forecast": 2.0
+        }
+    ]
+}

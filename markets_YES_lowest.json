@@ -7,7 +7,7 @@
     "locations": [
         {
             "name": "Paris",
-            "execution_time": "02:08",
+            "execution_time": "11:00",
             "slug_base": "lowest-temperature-in-paris-on",
             "keywords": [
                 "Paris",
@@ -20,7 +20,7 @@
         },
         {
             "name": "London",
-            "execution_time": "01:08",
+            "execution_time": "12:00",
             "slug_base": "lowest-temperature-in-london-on",
             "keywords": [
                 "London",
